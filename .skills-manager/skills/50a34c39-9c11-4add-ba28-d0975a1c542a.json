@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50a34c39-9c11-4add-ba28-d0975a1c542a",
+  "path": "ccf-project-scaffolder",
+  "path_key": "ccf-project-scaffolder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

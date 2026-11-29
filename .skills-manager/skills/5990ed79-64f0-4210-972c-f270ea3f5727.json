@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5990ed79-64f0-4210-972c-f270ea3f5727",
+  "path": "ccf-submission-checker",
+  "path_key": "ccf-submission-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

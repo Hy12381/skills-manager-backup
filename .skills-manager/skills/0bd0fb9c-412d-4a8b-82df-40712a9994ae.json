@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bd0fb9c-412d-4a8b-82df-40712a9994ae",
+  "path": "ccf-common",
+  "path_key": "ccf-common",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2abf0fe-dbe7-47ec-ae9e-c2fc368d5382",
+  "path": "ccf-idea-reviewer",
+  "path_key": "ccf-idea-reviewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

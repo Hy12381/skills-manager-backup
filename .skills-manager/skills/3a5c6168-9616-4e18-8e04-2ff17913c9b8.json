@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a5c6168-9616-4e18-8e04-2ff17913c9b8",
+  "path": "ccf-skill-forger",
+  "path_key": "ccf-skill-forger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

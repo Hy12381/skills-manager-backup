@@ -1,0 +1,9 @@
+{
+  "version": "0.13.0",
+  "source": "C:\\Users\\86132\\.skills-manager\\skill-sources\\ccfa-0.13.0\\ccfa-skills-0.13.0-lean",
+  "directories": [
+    "ccf-latex-templates",
+    "assets/visual-showcase"
+  ],
+  "archive_sha256": "a6341525bb4209f18c6a9f554098653f255d3190418d47bfb9596410aeca8e0d"
+}

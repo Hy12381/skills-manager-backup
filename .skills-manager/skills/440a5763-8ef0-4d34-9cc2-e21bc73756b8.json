@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "440a5763-8ef0-4d34-9cc2-e21bc73756b8",
+  "path": "ccf-pipeline-orchestrator",
+  "path_key": "ccf-pipeline-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

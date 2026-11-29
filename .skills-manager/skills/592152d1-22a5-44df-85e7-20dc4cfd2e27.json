@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "592152d1-22a5-44df-85e7-20dc4cfd2e27",
+  "path": "ccf-humanization",
+  "path_key": "ccf-humanization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

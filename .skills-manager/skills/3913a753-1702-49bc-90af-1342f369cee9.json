@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3913a753-1702-49bc-90af-1342f369cee9",
+  "path": "ccf-paper-to-exemplar",
+  "path_key": "ccf-paper-to-exemplar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

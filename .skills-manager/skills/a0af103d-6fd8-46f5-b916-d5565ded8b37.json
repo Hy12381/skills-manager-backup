@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0af103d-6fd8-46f5-b916-d5565ded8b37",
+  "path": "ccf-paper-reviewer",
+  "path_key": "ccf-paper-reviewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

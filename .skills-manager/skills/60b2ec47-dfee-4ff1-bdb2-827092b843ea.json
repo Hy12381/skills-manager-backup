@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60b2ec47-dfee-4ff1-bdb2-827092b843ea",
+  "path": "ccf-rebuttal-writer",
+  "path_key": "ccf-rebuttal-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

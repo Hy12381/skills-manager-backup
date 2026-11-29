@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42063c59-2817-4586-a750-80c8f55841aa",
+  "path": "ccf-research-engineer",
+  "path_key": "ccf-research-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

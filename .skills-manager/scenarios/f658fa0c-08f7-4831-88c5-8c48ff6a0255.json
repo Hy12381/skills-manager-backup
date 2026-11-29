@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "f658fa0c-08f7-4831-88c5-8c48ff6a0255",
+  "name": "科研默认",
+  "description": "科研优选主技能、语言保真与文档图表能力；CCFA 备用实现仅留库作相邻参考",
+  "icon": null,
+  "sort_order": 999
+}

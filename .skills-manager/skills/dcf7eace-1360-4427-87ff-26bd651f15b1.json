@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcf7eace-1360-4427-87ff-26bd651f15b1",
+  "path": "ccf-experiment-designer",
+  "path_key": "ccf-experiment-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b376f66-a384-40b9-ad82-39f978367963",
+  "path": "ccf-literature-searcher",
+  "path_key": "ccf-literature-searcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37b8f0c9-b32b-4a4d-bcfd-9390f29e60e0",
+  "path": "ccf-integrity-auditor",
+  "path_key": "ccf-integrity-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

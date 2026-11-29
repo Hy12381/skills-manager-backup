@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30f81323-7d63-4273-a811-b3fbb8057af5",
+  "path": "ccf-visual-composer",
+  "path_key": "ccf-visual-composer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

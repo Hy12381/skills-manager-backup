@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aba3cb5b-b0ea-4c5e-b160-b9dba11d11ed",
+  "path": "ccf-literature-monitor",
+  "path_key": "ccf-literature-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
